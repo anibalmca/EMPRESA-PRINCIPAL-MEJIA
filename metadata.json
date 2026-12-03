@@ -1,0 +1,6 @@
+{
+  "name": "MCOA SAC — Electricidad Industrial",
+  "description": "Portal central de soluciones digitales, cálculo normativo, simulación 3D y herramientas técnicas de MCOA SAC para ingenieros, arquitectos y técnicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
