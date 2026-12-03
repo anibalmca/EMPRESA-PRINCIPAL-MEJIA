@@ -158,9 +158,9 @@ export function EcosystemSection() {
             Ecosistema de Aplicaciones
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-300">
-            Accede directamente a nuestras plataformas activas de cálculo y
-            simulación 3D, y conoce los próximos módulos de automatización y
-            documentación técnica en desarrollo.
+            Accede directamente a nuestras plataformas activas de cálculo,
+            simulación 3D y automatización industrial, y conoce los próximos
+            módulos de documentación técnica en desarrollo.
           </p>
         </motion.div>
 

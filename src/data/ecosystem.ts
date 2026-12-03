@@ -101,8 +101,9 @@ export const ECOSYSTEM_APPS: EcosystemApp[] = [
     title: 'Entrenador de Diagramas y Automatización Industrial',
     description:
       'Plataforma interactiva para aprender e interpretar planos eléctricos: visualiza componentes reales (contactores, relés, temporizadores) junto a sus esquemas de mando y fuerza (inversión de giro, arranque estrella-triángulo).',
-    status: 'coming_soon',
-    actionLabel: 'En Desarrollo',
+    status: 'available',
+    url: 'https://simbologiamcoa.vercel.app/',
+    actionLabel: 'Abrir Aplicación',
     imageSrc: '/src/assets/images/app_automatizacion_industrial_1796326608692.jpg',
     imageAlt:
       'Tablero de automatización industrial con contactores, relés térmicos, temporizadores y cableado estructurado',
